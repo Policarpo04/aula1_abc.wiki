@@ -1,6 +1,8 @@
 nome_ficheiro_lista_de_eventos = "lista_de_eventos.pk" com este código criamos uma lista para todos os eventos que se vão realizar neste site
-
-def cria_evento(): aqui com este código criamos um novo evento para o usuário usufruir
+```
+def cria_evento():
+```
+aqui com este código criamos um novo evento para o usuário usufruir
 
 nome_evento = input("Nome do evento ") possibilitamos a visibilidade do nome do evento
 
