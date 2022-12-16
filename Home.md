@@ -2,7 +2,7 @@ nome_ficheiro_lista_de_eventos = "lista_de_eventos.pk" com este código criamos 
 ```
 def cria_evento():
 ```
-aqui com este código criamos um novo evento para o usuário usufruir
+aqui com este **código** criamos um novo evento para o usuário usufruir
 
 nome_evento = input("Nome do evento ") possibilitamos a visibilidade do nome do evento
 
